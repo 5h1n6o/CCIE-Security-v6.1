@@ -5,7 +5,6 @@ nav_order: 14
 parent: 4.0-Identity-Management
 ---
 
-# 4.0 Identity Management, Information Exchange, and Access Control
 # 4.14 Identity Mapping on Cisco ASA, Cisco ISE, Cisco WSA, and Cisco FTD
 
 Cisco ネットワーク セキュリティ アーキテクチャにおいて、アイデンティティ マッピング（Identity Mapping）は、IP アドレスという過渡的な識別子を「ユーザー名（User Name）」「所属グループ（Active Directory Group）」「セキュリティ グループ タグ（SGT: Security Group Tag）」といった永続的かつ文脈的（Contextual）な識別子に動的に紐付ける基盤技術です。Cisco Identity Services Engine (ISE) を中心とし、Cisco ASA (Adaptive Security Appliance)、Cisco FTD (Firepower Threat Defense) / FMC (Firepower Management Center)、および Cisco WSA (Web Security Appliance) が連携することで、暗黙的な IP ベースの制御から明示的なアイデンティティ ベースのアクセス制御（Identity-Aware Security）への昇格を実現します。
